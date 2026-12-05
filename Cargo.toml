@@ -1,0 +1,7 @@
+[package]
+name = "zora"
+version = "0.1.0"
+edition = "2024"
+description = "File-based local memory indexer for Markdown vaults"
+license = "AGPL-3.0-only"
+repository = "https://github.com/yicheng47/zora"
